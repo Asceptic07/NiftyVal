@@ -180,6 +180,20 @@ Open your browser and navigate to **[http://localhost:3000](http://localhost:300
 | **Moderately Overvalued** | `#fb923c` | Orange badge text (`rgba(249, 115, 22, 0.15)` bg) |
 | **Significantly Overvalued** | `#f87171` | Red badge text (`rgba(239, 68, 68, 0.15)` bg) |
 
+## 🤝 Contributing
+
+Contributions are welcome! To contribute:
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m "Add your feature"`)
+4. Push to the branch and open a Pull Request
+
+## ⚠️ Disclaimer
+
+This project is for educational and informational purposes only and does not constitute financial or investment advice. Always do your own research before making investment decisions.
+
+---
+
 ---
 
 ## 📜 License
